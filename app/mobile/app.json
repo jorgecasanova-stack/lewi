@@ -1,0 +1,18 @@
+{
+  "expo": {
+    "name": "Lewi",
+    "slug": "lewi",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSMicrophoneUsageDescription": "Lewi necesita acceso al micrófono para grabar notas de voz editoriales."
+      }
+    },
+    "android": {
+      "permissions": ["RECORD_AUDIO"]
+    }
+  }
+}
